@@ -9,10 +9,21 @@
     "client": "npm start --prefix client-app",
     "company": "npm start --prefix company-app"
   },
-  "keywords": ["upwork", "freelance", "marketplace", "react", "node"],
+  "keywords": [
+    "upwork",
+    "freelance",
+    "marketplace",
+    "react",
+    "node"
+  ],
   "author": "",
   "license": "MIT",
   "devDependencies": {
+    "@babel/plugin-transform-class-properties": "^7.28.6",
+    "@babel/plugin-transform-nullish-coalescing-operator": "^7.28.6",
+    "@babel/plugin-transform-numeric-separator": "^7.28.6",
+    "@babel/plugin-transform-optional-chaining": "^7.28.6",
+    "@babel/plugin-transform-private-methods": "^7.28.6",
     "concurrently": "^8.2.2"
   }
 }
